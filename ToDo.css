@@ -1,0 +1,66 @@
+#main_heading{
+    text-align: center;
+    font-family: sans-serif;
+    color: #0522e4;
+    font-size: 55px;
+    
+}
+
+body{
+    font-family: sans-serif;
+    background-color: rgb(224, 242, 255);
+    font-size: 30px;
+    font-weight: 700;
+    border:  solid 5px;
+    align-items: center;
+}
+
+#todo-input{
+    text-align: center;
+    padding: 10px;
+    margin-left: 10px;
+    border: solid black;
+}
+
+#todo-date{
+    text-align: center;
+    padding: 10px;
+    margin-left: 10px;
+    border: solid black;
+}
+
+#todo-add{
+    text-align: center;
+    padding: 15px;
+    margin-left: 10px;
+    background-color: rgb(40, 222, 40);
+    font-size: 15px;
+    font-weight: bold;
+    border: solid black;
+    cursor: pointer;
+}
+
+.todo-delete {
+    text-align: center;
+    padding: 10px;
+    margin-left: 10px;
+    background-color: rgb(216, 19, 19);
+    color: antiquewhite;
+    font-size: 15px;
+    font-weight: bold;
+    border: solid black;
+    cursor: pointer;
+}
+
+
+.grid-container{
+    justify-content: center;
+    align-items: center;
+    margin-left: 15px;
+    display: grid;
+    grid-template-columns: 200px 170px 100px ;
+    column-gap: 10px;
+    row-gap: 10px;
+    margin-top: 30px;
+    margin-bottom: 5px;
+}

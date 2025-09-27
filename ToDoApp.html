@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- link to css -->
+    <link rel="stylesheet" href="ToDo.css">
+</head>
+<body>
+    <!-- link to js -->
+    <script src="ToDo.js"></script>
+
+    <h1 id="main_heading"> Todo App </h1>
+
+    <div class="grid-container">
+        <!-- input text area ke liye  -->
+        <input id="todo-input" type="text" placeholder="Enter TODO here...">
+        <input id="todo-date" type="date">
+        
+        <!-- kaam add karne ke liye. -->
+        <button id="todo-add" 
+        onclick="addTodo()"> Add </button>
+
+    </div>
+    
+    <div class="todo-container grid-container"></div>
+    
+</body>
+</html>
